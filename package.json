@@ -38,10 +38,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/joeyeomans/trading-212-mcp.git"
+    "url": "git+https://github.com/joe-yeomans/trading-212-mcp.git"
   },
-  "homepage": "https://github.com/joeyeomans/trading-212-mcp#readme",
+  "homepage": "https://github.com/joe-yeomans/trading-212-mcp#readme",
   "bugs": {
-    "url": "https://github.com/joeyeomans/trading-212-mcp/issues"
+    "url": "https://github.com/joe-yeomans/trading-212-mcp/issues"
   }
 }

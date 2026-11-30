@@ -46,7 +46,7 @@ first install, so you don't need to clone anything.
 | Type | Command |
 | Command | `npx` |
 | Arguments | `-y` |
-| | `github:joeyeomans/trading-212-mcp` |
+| | `github:joe-yeomans/trading-212-mcp` |
 | Environment | `T212_API_KEY`, `T212_API_SECRET` |
 
 **Claude Code**
@@ -56,7 +56,7 @@ claude mcp add trading-212 \
   -e T212_API_KEY=your-key \
   -e T212_API_SECRET=your-secret \
   -e T212_ENV=live \
-  -- npx -y github:joeyeomans/trading-212-mcp
+  -- npx -y github:joe-yeomans/trading-212-mcp
 ```
 
 **Claude Desktop / Cursor / other clients** (`mcpServers` JSON config)
@@ -66,7 +66,7 @@ claude mcp add trading-212 \
   "mcpServers": {
     "trading-212": {
       "command": "npx",
-      "args": ["-y", "github:joeyeomans/trading-212-mcp"],
+      "args": ["-y", "github:joe-yeomans/trading-212-mcp"],
       "env": {
         "T212_API_KEY": "your-key",
         "T212_API_SECRET": "your-secret",
@@ -100,7 +100,7 @@ that says when the limit resets.
 ## Development
 
 ```bash
-git clone https://github.com/joeyeomans/trading-212-mcp.git
+git clone https://github.com/joe-yeomans/trading-212-mcp.git
 cd trading-212-mcp
 npm install        # also builds dist/
 npm run dev        # tsc --watch
