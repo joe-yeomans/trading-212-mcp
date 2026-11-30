@@ -1,0 +1,47 @@
+{
+  "name": "trading-212-mcp",
+  "version": "0.1.0",
+  "description": "Read-only MCP server for the Trading 212 Public API — let AI agents view your Trading 212 account.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "trading-212-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "prepare": "tsc"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "trading212",
+    "trading-212",
+    "investing",
+    "ai-agent"
+  ],
+  "engines": {
+    "node": ">=20.12"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joeyeomans/trading-212-mcp.git"
+  },
+  "homepage": "https://github.com/joeyeomans/trading-212-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/joeyeomans/trading-212-mcp/issues"
+  }
+}
