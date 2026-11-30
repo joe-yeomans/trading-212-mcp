@@ -23,7 +23,7 @@ export class Trading212Client {
   private readonly baseUrl: string;
   private readonly authHeader: string;
 
-  constructor({ apiKey, apiSecret, environment = "demo" }: Trading212ClientOptions) {
+  constructor({ apiKey, apiSecret, environment = "live" }: Trading212ClientOptions) {
     this.baseUrl = `https://${environment}.trading212.com`;
     this.authHeader = `Basic ${Buffer.from(`${apiKey}:${apiSecret}`).toString("base64")}`;
   }

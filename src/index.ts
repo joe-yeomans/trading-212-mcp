@@ -30,7 +30,7 @@ if (args.config) {
 
 const apiKey = args["api-key"] ?? process.env.T212_API_KEY;
 const apiSecret = args["api-secret"] ?? process.env.T212_API_SECRET;
-const environment = (args.env ?? process.env.T212_ENV ?? "demo").toLowerCase() as Environment;
+const environment = (args.env ?? process.env.T212_ENV ?? "live").toLowerCase() as Environment;
 
 if (!apiKey || !apiSecret) {
   fail("Missing Trading 212 credentials. Set T212_API_KEY and T212_API_SECRET, or pass --config <path>.");

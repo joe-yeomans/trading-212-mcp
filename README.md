@@ -32,7 +32,7 @@ Paginated tools return `{ items, nextCursor }`. To get the next page, pass `next
 In the Trading 212 app, go to **Settings → API (Beta)** and generate an API key. You get a
 **key** and a **secret**. This server only reads data, so give the key read permissions only.
 
-Keys are tied to either your **demo** (practice) or **live** account. Set `T212_ENV` to match.
+Keys are tied to either your **demo** (practice) or **live** account. Set `T212_ENV=demo` if you are using a practice-account key.
 
 ### 2. Add to your MCP client
 
@@ -47,7 +47,7 @@ first install, so you don't need to clone anything.
 | Command | `npx` |
 | Arguments | `-y` |
 | | `github:joeyeomans/trading-212-mcp` |
-| Environment | `T212_API_KEY`, `T212_API_SECRET`, `T212_ENV=live` |
+| Environment | `T212_API_KEY`, `T212_API_SECRET` |
 
 **Claude Code**
 
@@ -86,7 +86,7 @@ If your client has no environment variable field, keep the credentials in a `.en
 | --- | --- | --- | --- |
 | `T212_API_KEY` | yes | | API key |
 | `T212_API_SECRET` | yes | | API secret |
-| `T212_ENV` | no | `demo` | `demo` or `live` |
+| `T212_ENV` | no | `live` | `live` or `demo` |
 
 Priority, highest first: flags (`--api-key`, `--api-secret`, `--env`), then environment
 variables, then the `--config` file.
