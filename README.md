@@ -88,8 +88,38 @@ If your client has no environment variable field, keep the credentials in a `.en
 | `T212_API_SECRET` | yes | | API secret |
 | `T212_ENV` | no | `live` | `live` or `demo` |
 
-Priority, highest first: flags (`--api-key`, `--api-secret`, `--env`), then environment
-variables, then the `--config` file.
+Priority, highest first: flags (`--api-key`, `--api-secret`, `--env`), then the `--config`
+file, then environment variables.
+
+### Multiple accounts
+
+Because a `--config` file overrides environment variables, you can run one connector per
+account (for example Invest and Stocks ISA), each with its own config file:
+
+```bash
+# ~/.config/trading-212-mcp/invest.env
+T212_API_KEY=...
+T212_API_SECRET=...
+
+# ~/.config/trading-212-mcp/isa.env
+T212_API_KEY=...
+T212_API_SECRET=...
+```
+
+```json
+{
+  "mcpServers": {
+    "t212-invest": {
+      "command": "npx",
+      "args": ["-y", "github:joe-yeomans/trading-212-mcp", "--config", "/Users/you/.config/trading-212-mcp/invest.env"]
+    },
+    "t212-isa": {
+      "command": "npx",
+      "args": ["-y", "github:joe-yeomans/trading-212-mcp", "--config", "/Users/you/.config/trading-212-mcp/isa.env"]
+    }
+  }
+}
+```
 
 ## Rate limits
 
