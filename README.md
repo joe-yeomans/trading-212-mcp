@@ -1,5 +1,8 @@
 # trading-212-mcp
 
+[![CI](https://github.com/joe-yeomans/trading-212-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/joe-yeomans/trading-212-mcp/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 A small, **read-only** [Model Context Protocol](https://modelcontextprotocol.io) server for the
 [Trading 212 Public API](https://docs.trading212.com/api). It lets an AI agent (Claude, Cursor, etc.)
 look at your Trading 212 account: balances, positions, orders, dividends and transactions.
@@ -138,6 +141,18 @@ npm run dev        # tsc --watch
 
 To run your local build, point your client at `node /absolute/path/to/trading-212-mcp/dist/index.js`.
 
+## Contributing
+
+Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md). To report a security issue, see
+[SECURITY.md](SECURITY.md).
+
+## Disclaimer
+
+This is an unofficial, community project. It isn't affiliated with, endorsed by or supported by
+Trading 212. "Trading 212" is a trademark of its respective owner. The software is provided "as is"
+without warranty (see [LICENSE](LICENSE)). Nothing it outputs is financial advice. You are responsible
+for keeping your API credentials secure.
+
 ## License
 
-MIT
+[MIT](LICENSE)

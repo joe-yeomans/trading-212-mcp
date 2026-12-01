@@ -1,0 +1,15 @@
+name: Feature request
+description: Suggest a new tool or improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to do?
+      description: Which Trading 212 data or endpoint, and what you'd use it for.
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: |
+        Note: this project is intentionally **read-only**. Requests for order placement or other write actions are out of scope.
